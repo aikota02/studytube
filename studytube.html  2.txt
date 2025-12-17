@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyTube</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f5f7fb; }
+    header { padding: 16px; background: #111827; color: #fff; }
+    main { padding: 16px; max-width: 960px; margin: auto; }
+    .hint { color: #6b7280; margin-bottom: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: #fff; border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,.06); padding: 12px; }
+    iframe { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; border: 0; }
+    footer { text-align: center; color: #9ca3af; padding: 16px; }
+    .tag { display: inline-block; padding: 4px 8px; background: #e5e7eb; border-radius: 999px; font-size: 12px; margin-right: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StudyTube</h1>
+    <p>学習動画だけを見るためのシンプルなページ</p>
+  </header>
+  <main>
+    <p class="hint">※ ここに<strong>学習用と決めた動画ID</strong>だけを入れることで、誘惑を断ち切れます。</p>
+
+    <div class="grid">
+      <!-- 例：動画カード（videoId を差し替えて使う） -->
+      <div class="card">
+        <div class="tag">物理</div><div class="tag">運動の法則</div>
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <div class="tag">歴史</div><div class="tag">明治</div>
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <div class="tag">数学</div><div class="tag">三角比</div>
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" allowfullscreen></iframe>
+      </div>
+    </div>
+  </main>
+  <footer>© StudyTube</footer>
+</body>
+</html>
